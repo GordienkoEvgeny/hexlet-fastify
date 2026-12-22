@@ -1,0 +1,19 @@
+<% layout("../layouts/page") %>
+
+<form role="form" method="GET" action="<%= it.routes.coursesPath() %>">
+  <input type="search" name="term" value="<%= it.term ?? '' %>" />
+  <input type="submit" value="search" />
+</form>
+
+<% if (it.courses.length === 0) { %>
+  <p>Курсы не найдены</p>
+<% } else { %>
+  <ul>
+    <% it.courses.forEach((course) => { %>
+      <li>
+        <h3><%= course.title %></h3>
+        <p><%= course.description %></p>
+      </li>
+    <% }) %>
+  </ul>
+<% } %>
