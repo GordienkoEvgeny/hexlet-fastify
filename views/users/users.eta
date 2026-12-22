@@ -1,13 +1,18 @@
-<!doctype html>
-<html lang="en">
 <% layout("../layouts/page") %>
-    <head>
-        <title>Users!</title>
-    </head>
-    <body>
-        <main>
-        <h1>Users page!</h1>
-        <p>Users!</p>
-        </main>
-    </body>
-</html>
+
+<h1>Users page!</h1>
+
+<p><a href="<%= it.routes.newUserPath() %>">Добавить пользователя</a></p>
+
+<% if (it.users.length === 0) { %>
+  <p>Пользователей пока нет</p>
+<% } else { %>
+  <ul>
+    <% it.users.forEach((user) => { %>
+      <li>
+        <strong><%= user.name %></strong> — <%= user.email %>
+      </li>
+    <% }) %>
+  </ul>
+<% } %>
+

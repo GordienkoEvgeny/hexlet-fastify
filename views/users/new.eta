@@ -1,0 +1,29 @@
+<% layout("../layouts/page") %>
+
+<% if (it.error) { %>
+  <p style="color: red;"><%= it.error.message %></p>
+<% } %>
+
+<form action="<%= it.routes.usersPath() %>" method="post">
+  <div>
+    <label>Имя:
+      <input type="text" name="name" value="<%= it.name ?? '' %>" />
+    </label>
+  </div>
+  <div>
+    <label>Email:
+      <input type="email" name="email" value="<%= it.email ?? '' %>" required />
+    </label>
+  </div>
+  <div>
+    <label>Пароль:
+      <input type="password" name="password" required />
+    </label>
+  </div>
+  <div>
+    <label>Подтверждение пароля:
+      <input type="password" name="passwordConfirmation" required />
+    </label>
+  </div>
+  <input type="submit" value="Зарегистрировать" />
+</form>

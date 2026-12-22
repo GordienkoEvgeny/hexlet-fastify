@@ -5,8 +5,8 @@
   </head>
   <body>
   <h1> layouts test </h1>
-    <p><a href="/">Главная</a><p>
-    <p><a href="/users">Список пользователей</a><p>
+    <p><a href="<%=it.routes.rootPath()%>">Главная</a><p>
+    <p><a href="<%=it.routes.usersPath()%>">Список пользователей</a><p>
     <%~ it.body %>
   </body>
 </html>
