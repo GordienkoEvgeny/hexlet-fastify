@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+    <% layout("layouts/page") %>
+    <head>
+        <title>Hello Hexlet!</title>
+    </head>
+    <body>
+        <main>
+        <h1>Hello, World!</h1>
+        <p>Fastify + Eta</p>
+        </main>
+    </body>
+</html>

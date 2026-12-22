@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<% layout("../layouts/page") %>
+    <head>
+        <title>Users!</title>
+    </head>
+    <body>
+        <main>
+        <h1>Users page!</h1>
+        <p>Users!</p>
+        </main>
+    </body>
+</html>

@@ -1,0 +1,12 @@
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  </head>
+  <body>
+  <h1> layouts test </h1>
+    <p><a href="/">Главная</a><p>
+    <p><a href="/users">Список пользователей</a><p>
+    <%~ it.body %>
+  </body>
+</html>
